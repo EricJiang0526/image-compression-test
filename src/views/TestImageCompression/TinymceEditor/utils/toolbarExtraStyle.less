@@ -1,0 +1,84 @@
+.tox-editor-header {
+  .tox-toolbar {
+    position: relative;
+    background: none !important;
+    border-bottom: 1px solid #ebf0fa;
+    .tox-toolbar__group[role='toolbar'] {
+      height: 48px;
+      padding: 0 7px;
+      box-sizing: border-box;
+      button[title='格式'] {
+        width: 96px;
+      }
+      button[title='字体'] {
+        width: 96px;
+      }
+      button[title='字体大小'] {
+        width: 64px;
+      }
+      .tox-tbtn {
+        width: 32px;
+      }
+      .tox-mbtn {
+        width: 64px;
+      }
+      .tox-tbtn--select {
+        width: auto;
+      }
+      .tox-split-button__chevron {
+        width: 16px;
+      }
+      &:nth-child(4) {
+        border-right: none;
+      }
+    }
+  }
+}
+
+.tox {
+  .tox-tbtn svg,
+  .tox-split-button .tox-tbtn__select-chevron,
+  .tox-mbtn[role="menuitem"] .tox-mbtn__select-chevron {
+    transform: scale(0.83) !important;
+  }
+  .tox-tiered-menu {
+    .tox-collection__item-icon {
+      transform: scale(0.83) !important;
+    }
+    // .tox-menu-nav__js .tox-collection__item-icon{
+    //   transform: scale(1) !important;
+    // }
+  }
+  .tox-dialog__title {
+    font-size: 16px !important;
+  }
+}
+
+
+
+.tox-fullscreen {
+  .tox-editor-container {
+    .tox-editor-header{
+      .tox-toolbar {
+        &::after {
+          content: "";
+          position: absolute;
+          left: 0;
+          right: 0;
+          top: 50%;
+          transform: translateY(-50%);
+          border-top: none;
+        }
+        .tox-toolbar__group[role='toolbar'] {
+          &:nth-child(4) {
+            border-right: 1px solid #ebf0fa;
+          }
+        }
+      }
+    }
+  }
+}
+
+.tox-collection__item-label {
+	font-size: 14px !important;
+}

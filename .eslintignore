@@ -1,0 +1,15 @@
+es/
+lib/
+dist/
+node_modules/
+assets/
+scripts/
+/*.html
+/docs/
+lib/
+/**/font
+/**/fonts
+/**/dist*
+package.json
+.env.*
+.*
